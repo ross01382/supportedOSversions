@@ -1,0 +1,230 @@
+{
+  "_last_updated": "2026-12-01T02:02:13.101698+00:00",
+  "_sources": {
+    "endoflife": "https://endoflife.date",
+    "apple": "https://support.apple.com/en-us/100100",
+    "chrome": "https://googlechromelabs.github.io/chrome-for-testing/last-known-good-versions.json",
+    "chrome_history": "https://versionhistory.googleapis.com/v1/chrome/platforms/win/channels/stable/versions?order_by=version%20desc&page_size=200",
+    "edge": "https://edgeupdates.microsoft.com/api/products?view=enterprise",
+    "firefox": "https://product-details.mozilla.org/1.0/firefox_versions.json",
+    "firefox_history": "https://product-details.mozilla.org/1.0/firefox_history_stability_releases.json"
+  },
+  "_browsers": {
+    "Google Chrome": {
+      "supported": [
+        {
+          "version": "158.0.8127.88"
+        }
+      ]
+    },
+    "Microsoft Edge": {
+      "supported": [
+        {
+          "version": "158.0.4370.45"
+        }
+      ]
+    },
+    "Mozilla Firefox": {
+      "supported": [
+        {
+          "version": "161.0"
+        }
+      ]
+    },
+    "Apple Safari": {
+      "supported": [
+        {
+          "version": "27.2"
+        }
+      ]
+    }
+  },
+  "macOS": {
+    "supported": [
+      {
+        "version": "27",
+        "latest": "27.2.1",
+        "eol": false
+      },
+      {
+        "version": "26",
+        "latest": "26.7.3",
+        "eol": false
+      },
+      {
+        "version": "15",
+        "latest": "15.8.3",
+        "eol": false
+      }
+    ]
+  },
+  "iOS": {
+    "supported": [
+      {
+        "version": "27",
+        "latest": "27.2.1",
+        "eol": false
+      },
+      {
+        "version": "26",
+        "latest": "26.7.3",
+        "eol": false
+      }
+    ]
+  },
+  "Android": {
+    "supported": [
+      {
+        "version": "17",
+        "latest": null,
+        "eol": false
+      },
+      {
+        "version": "16",
+        "latest": null,
+        "eol": false
+      },
+      {
+        "version": "15",
+        "latest": null,
+        "eol": false
+      },
+      {
+        "version": "14",
+        "latest": null,
+        "eol": false
+      }
+    ]
+  },
+  "Windows": {
+    "supported": [
+      {
+        "version": "11-26h2-e",
+        "latest": "10.0.26300",
+        "eol": "2029-10-09"
+      },
+      {
+        "version": "11-26h2-w",
+        "latest": "10.0.26300",
+        "eol": "2028-10-10"
+      },
+      {
+        "version": "11-26h1-e",
+        "latest": "10.0.28000",
+        "eol": "2029-03-13"
+      },
+      {
+        "version": "11-26h1-w",
+        "latest": "10.0.28000",
+        "eol": "2028-03-14"
+      },
+      {
+        "version": "11-25h2-e",
+        "latest": "10.0.26200",
+        "eol": "2028-10-10"
+      },
+      {
+        "version": "11-25h2-w",
+        "latest": "10.0.26200",
+        "eol": "2027-10-12"
+      },
+      {
+        "version": "11-24h2-iot-lts",
+        "latest": "10.0.26100",
+        "eol": "2034-10-10"
+      },
+      {
+        "version": "11-24h2-e-lts",
+        "latest": "10.0.26100",
+        "eol": "2029-10-09"
+      },
+      {
+        "version": "11-24h2-e",
+        "latest": "10.0.26100",
+        "eol": "2027-10-12"
+      },
+      {
+        "version": "10-1809-e-lts",
+        "latest": "10.0.17763",
+        "eol": "2029-01-09"
+      },
+      {
+        "version": "10-21h2-iot-lts",
+        "latest": "10.0.19044",
+        "eol": "2032-01-13"
+      },
+      {
+        "version": "10-21h2-e-lts",
+        "latest": "10.0.19044",
+        "eol": "2027-01-12"
+      }
+    ]
+  },
+  "Windows Server": {
+    "supported": [
+      {
+        "version": "2025",
+        "latest": "10.0.26100",
+        "eol": "2034-11-14"
+      },
+      {
+        "version": "2022",
+        "latest": "10.0.20348",
+        "eol": "2031-10-14"
+      },
+      {
+        "version": "2019",
+        "latest": "10.0.17763",
+        "eol": "2029-01-09"
+      },
+      {
+        "version": "2016",
+        "latest": "10.0.14393",
+        "eol": "2027-01-12"
+      }
+    ]
+  },
+  "Ubuntu": {
+    "supported": [
+      {
+        "version": "26.10",
+        "latest": "26.10",
+        "eol": "2027-07-15"
+      },
+      {
+        "version": "26.04",
+        "latest": "26.04.1",
+        "eol": "2031-05-29"
+      },
+      {
+        "version": "24.04",
+        "latest": "24.04.5",
+        "eol": "2029-05-31"
+      },
+      {
+        "version": "22.04",
+        "latest": "22.04.5",
+        "eol": "2027-06-01"
+      }
+    ]
+  },
+  "Red Hat Enterprise Linux": {
+    "supported": [
+      {
+        "version": "10",
+        "latest": "10.3",
+        "eol": "2035-05-31"
+      },
+      {
+        "version": "9",
+        "latest": "9.9",
+        "eol": "2032-05-31"
+      },
+      {
+        "version": "8",
+        "latest": "8.10",
+        "eol": "2029-05-31"
+      }
+    ]
+  }
+}
