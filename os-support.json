@@ -15,22 +15,12 @@
         {
           "version": "158.0.8127.88"
         }
-      ],
-      "unsupported": [
-        {
-          "version": "157.0.8103.81"
-        }
       ]
     },
     "Microsoft Edge": {
       "supported": [
         {
           "version": "158.0.4370.45"
-        }
-      ],
-      "unsupported": [
-        {
-          "version": "157.0.4341.60"
         }
       ]
     },
@@ -39,22 +29,12 @@
         {
           "version": "161.0"
         }
-      ],
-      "unsupported": [
-        {
-          "version": "160.0.1"
-        }
       ]
     },
     "Apple Safari": {
       "supported": [
         {
           "version": "27.2"
-        }
-      ],
-      "unsupported": [
-        {
-          "version": "26.6.1"
         }
       ]
     }
@@ -64,28 +44,17 @@
       {
         "version": "27",
         "latest": "27.2.1",
-        "eol": false,
-        "previous": null
+        "eol": false
       },
       {
         "version": "26",
         "latest": "26.7.3",
-        "eol": false,
-        "previous": "26.7.2"
+        "eol": false
       },
       {
         "version": "15",
         "latest": "15.8.3",
-        "eol": false,
-        "previous": "15.8.2"
-      }
-    ],
-    "unsupported": [
-      {
-        "version": "14",
-        "latest": "14.8.9",
-        "eol": "2026-09-14",
-        "previous": "14.8.8"
+        "eol": false
       }
     ]
   },
@@ -94,40 +63,12 @@
       {
         "version": "27",
         "latest": "27.2.1",
-        "eol": false,
-        "previous": "27.2"
+        "eol": false
       },
       {
         "version": "26",
         "latest": "26.7.3",
-        "eol": false,
-        "previous": "26.7.2"
-      },
-      {
-        "version": "18",
-        "latest": "18.7.12",
-        "eol": false,
-        "previous": "18.7.11"
-      },
-      {
-        "version": "16",
-        "latest": "16.7.16",
-        "eol": false,
-        "previous": "16.7.15"
-      },
-      {
-        "version": "15",
-        "latest": "15.8.8",
-        "eol": false,
-        "previous": "15.8.7"
-      }
-    ],
-    "unsupported": [
-      {
-        "version": "17",
-        "latest": "17.7.7",
-        "eol": "2025-05-13",
-        "previous": null
+        "eol": false
       }
     ]
   },
@@ -152,13 +93,6 @@
         "version": "14",
         "latest": null,
         "eol": false
-      }
-    ],
-    "unsupported": [
-      {
-        "version": "13",
-        "latest": null,
-        "eol": "2026-03-02"
       }
     ]
   },
@@ -224,13 +158,6 @@
         "latest": "10.0.19044",
         "eol": "2027-01-12"
       }
-    ],
-    "unsupported": [
-      {
-        "version": "11-24h2-w",
-        "latest": "10.0.26100",
-        "eol": "2026-10-13"
-      }
     ]
   },
   "Windows Server": {
@@ -254,13 +181,6 @@
         "version": "2016",
         "latest": "10.0.14393",
         "eol": "2027-01-12"
-      }
-    ],
-    "unsupported": [
-      {
-        "version": "2012-r2",
-        "latest": "6.3.9600",
-        "eol": "2023-10-10"
       }
     ]
   },
@@ -286,13 +206,6 @@
         "latest": "22.04.5",
         "eol": "2027-06-01"
       }
-    ],
-    "unsupported": [
-      {
-        "version": "25.10",
-        "latest": "25.10",
-        "eol": "2026-07-01"
-      }
     ]
   },
   "Red Hat Enterprise Linux": {
@@ -311,13 +224,6 @@
         "version": "8",
         "latest": "8.10",
         "eol": "2029-05-31"
-      }
-    ],
-    "unsupported": [
-      {
-        "version": "7",
-        "latest": "7.9",
-        "eol": "2024-06-30"
       }
     ]
   }

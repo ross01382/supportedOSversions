@@ -674,33 +674,8 @@ function createRow(
 
     }
 
-    /*
-        Apple OS:
-        show previous minor/security release.
-    */
-
-    else if (
-        (
-            operatingSystem === "macOS"
-            ||
-            operatingSystem === "iOS"
-        )
-        &&
-        supported
-    ) {
-
-        if (item.previous) {
-
-            latest.textContent =
-                "Previous: "
-                + item.previous;
-
-        } else {
-
-            latest.textContent =
-                "";
-        }
-
+    else if (operatingSystem === "macOS" || operatingSystem === "iOS") {
+        latest.textContent = "";
     } else {
 
         latest.textContent =
@@ -842,7 +817,7 @@ function createCard(
     ) {
 
         right.textContent =
-            "Previous release";
+            "";
 
     } else {
 
@@ -898,9 +873,28 @@ function createCard(
         Supported versions
     */
 
-    const supported =
-        data.supported || [];
-
+    let supported = data.supported || [];
+    if (operatingSystem === "iOS") {
+        const parts = v => String(v || "").split(".").map(Number);
+        const compare = (a, b) => {
+            const x = parts(a), y = parts(b);
+            for (let i = 0; i < Math.max(x.length, y.length); i++) {
+                const diff = (x[i] || 0) - (y[i] || 0);
+                if (diff) return diff;
+            }
+            return 0;
+        };
+        const seen = new Set();
+        supported = [...supported]
+            .filter(item => item.latest)
+            .sort((a, b) => compare(b.latest, a.latest))
+            .filter(item => {
+                const major = parts(item.latest)[0];
+                if (seen.has(major)) return false;
+                seen.add(major);
+                return true;
+            }).slice(0, 2);
+    }
 
     supported.forEach(
         function(item) {
@@ -915,50 +909,6 @@ function createCard(
             );
         }
     );
-
-
-    /*
-        Previous unsupported version
-    */
-
-    const unsupported =
-        data.unsupported || [];
-
-
-    if (
-        unsupported.length > 0
-    ) {
-
-        const heading =
-            document.createElement(
-                "div"
-            );
-
-        heading.className =
-            "unsupported-title";
-
-        heading.textContent =
-            "Previous unsupported";
-
-        card.appendChild(
-            heading
-        );
-
-
-        unsupported.forEach(
-            function(item) {
-
-                card.appendChild(
-                    createRow(
-                        item,
-                        false,
-                        operatingSystem,
-                        false
-                    )
-                );
-            }
-        );
-    }
 
 
     return card;
@@ -1061,46 +1011,6 @@ function createBrowserCard(
             );
         }
     );
-
-
-    const unsupported =
-        data.unsupported || [];
-
-
-    if (
-        unsupported.length > 0
-    ) {
-
-        const heading =
-            document.createElement(
-                "div"
-            );
-
-        heading.className =
-            "unsupported-title";
-
-        heading.textContent =
-            "Previous unsupported";
-
-        card.appendChild(
-            heading
-        );
-
-
-        unsupported.forEach(
-            function(item) {
-
-                card.appendChild(
-                    createRow(
-                        item,
-                        false,
-                        browser,
-                        true
-                    )
-                );
-            }
-        );
-    }
 
 
     return card;

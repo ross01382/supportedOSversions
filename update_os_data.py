@@ -156,6 +156,24 @@ def is_supported(item):
     return False
 
 
+def select_ios_versions(entries, history):
+    by_major = {}
+    for entry in entries:
+        major = version_major(entry.get("version"))
+        if major is None:
+            continue
+        candidates = [v for v in history if version_major(v) == major]
+        if entry.get("latest"):
+            candidates.append(entry["latest"])
+        if not candidates:
+            continue
+        item = dict(entry)
+        item["latest"] = max(candidates, key=version_tuple)
+        if major not in by_major or version_tuple(item["latest"]) > version_tuple(by_major[major]["latest"]):
+            by_major[major] = item
+    return [by_major[m] for m in sorted(by_major, reverse=True)[:2]]
+
+
 # ============================================================
 # HTML CLEANING
 # ============================================================
@@ -1009,31 +1027,6 @@ for (
         }
 
 
-        # ----------------------------------------------------
-        # Apple minor/security releases
-        # ----------------------------------------------------
-
-        if (
-            display_name
-            in (
-                "macOS",
-                "iOS"
-            )
-            and
-            latest
-        ):
-
-            entry["previous"] = (
-                find_previous_same_major(
-                    latest,
-                    apple_history.get(
-                        display_name,
-                        []
-                    )
-                )
-            )
-
-
         if is_supported(
             release
         ):
@@ -1064,29 +1057,12 @@ for (
     )
 
 
-    unsupported = sorted(
-        unsupported,
-        key=lambda item:
-            version_tuple(
-                item.get(
-                    "version",
-                    ""
-                )
-            ),
-        reverse=True
-    )
+    if display_name == "iOS":
+        # Keep one latest patched release per major generation.
+        # Use actual major numbers, including Apple's numbering jump.
+        supported = select_ios_versions(supported, apple_history.get("iOS", []))
 
-
-    result[
-        display_name
-    ] = {
-
-        "supported":
-            supported,
-
-        "unsupported":
-            unsupported[:1],
-    }
+    result[display_name] = {"supported": supported}
 
 
 # ============================================================
@@ -1154,6 +1130,9 @@ except Exception as error:
 # ============================================================
 # WRITE JSON
 # ============================================================
+
+for browser_data in result["_browsers"].values():
+    browser_data.pop("unsupported", None)
 
 with open(
     "os-support.json",
