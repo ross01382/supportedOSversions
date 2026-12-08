@@ -1,5 +1,5 @@
 {
-  "_last_updated": "2026-12-08T01:59:06.524933+00:00",
+  "_last_updated": "2026-12-08T18:24:51.084365+00:00",
   "_sources": {
     "endoflife": "https://endoflife.date",
     "apple": "https://support.apple.com/en-us/100100",
@@ -27,7 +27,7 @@
     "Mozilla Firefox": {
       "supported": [
         {
-          "version": "161.0.1"
+          "version": "162.0"
         }
       ]
     },
