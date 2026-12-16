@@ -1,5 +1,5 @@
 {
-  "_last_updated": "2026-12-15T13:55:53.729829+00:00",
+  "_last_updated": "2026-12-16T08:33:12.108094+00:00",
   "_sources": {
     "endoflife": "https://endoflife.date",
     "apple": "https://support.apple.com/en-us/100100",
@@ -13,7 +13,7 @@
     "Google Chrome": {
       "supported": [
         {
-          "version": "159.0.8154.59"
+          "version": "159.0.8154.107"
         }
       ]
     },
@@ -27,7 +27,7 @@
     "Mozilla Firefox": {
       "supported": [
         {
-          "version": "162.0"
+          "version": "162.0.1"
         }
       ]
     },
@@ -43,17 +43,17 @@
     "supported": [
       {
         "version": "27",
-        "latest": "27.2.1",
+        "latest": "27.3",
         "eol": false
       },
       {
         "version": "26",
-        "latest": "26.7.3",
+        "latest": "26.7.4",
         "eol": false
       },
       {
         "version": "15",
-        "latest": "15.8.3",
+        "latest": "15.8.4",
         "eol": false
       }
     ]
