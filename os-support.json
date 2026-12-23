@@ -1,5 +1,5 @@
 {
-  "_last_updated": "2026-12-22T23:05:46.967570+00:00",
+  "_last_updated": "2026-12-23T05:59:48.847772+00:00",
   "_sources": {
     "endoflife": "https://endoflife.date",
     "apple": "https://support.apple.com/en-us/100100",
@@ -43,17 +43,17 @@
     "supported": [
       {
         "version": "27",
-        "latest": "27.3",
+        "latest": "27.3.1",
         "eol": false
       },
       {
         "version": "26",
-        "latest": "26.7.4",
+        "latest": "26.7.5",
         "eol": false
       },
       {
         "version": "15",
-        "latest": "15.8.4",
+        "latest": "15.8.5",
         "eol": false
       }
     ]
